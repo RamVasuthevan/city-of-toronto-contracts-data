@@ -2913,185 +2913,186 @@ _id,Workspace Number,Reason,Contract Date,Supplier Name,Contract Amount,Division
 2912,CW2319782,Bridging Contract,2026-05-01,"ONTARIO REDIMIX, A DIVISION OF CRH CANADA GROUP INC",175000.00,Parks and Recreation,,None
 2913,CW2324183,Compatible,2026-05-20,MUNICIPAL VU CONSULTING INC,313800.00,Transportation Services,,None
 2914,CW2328413,Time Constraint,2026-10-16,"GREEN MAPLES ENVIRONMENTAL INC, THE",135119.89,Solid Waste Management Services,,None
-2915,CW2310036,Compatible,2025-11-29,SIGHT N SOUND DESIGN INC,35975.00,Toronto Court Services,,None
-2916,CW2324835,Other,2026-08-01,BLACK & MCDONALD LIMITED,16027600.00,Transportation Services,,None
-2917,CW2317010,Exclusive Rights,2026-04-01,READ JONES CHRISTOFFERSEN LTD,3272178.00,Corporate Real Estate Management,,None
-2918,CW2322194,Exclusive Rights,2026-06-01,MICROSOFT CANADA INC,11539594.80,Technology Services,,None
-2919,CW2311812,Absence of competition,2025-09-29,Crean Consulting,25000,Ombudsman Toronto,,None
-2920,CW2308649,Exclusive Rights,2025-02-05,ALL TURF LTD,11995.00,Parks and Recreation,,None
-2921,CW2307572,Exclusive Rights,2025-04-16,SIEMENS HEALTHINEERS,484906.00,Toronto Paramedic Services,,None
-2922,CW2314392,Bridging Contract,2026-01-03,CITY DISPENSERS INC,500000.00,Employment & Social Services,,None
-2923,CW2325911,Bridging Contract,2026-10-01,R&M GORMAN HAY & STRAW INC,50000.00,Parks and Recreation,,None
-2924,CW2320392,Compatible,2026-11-05,N BARRY LYON CONSULTANTS LTD,60000,Housing Secretariat,,None
-2925,CW2320392,Compatible,2026-11-05,N. Barry Lyon Consultants Limited,60000,Housing Secretariat,,None
-2926,CW2311025,Other,2025-10-10,NEPTUNE TECHNOLOGY GROUP (CANADA) LTD,54920500,Toronto Water,,None
-2927,CW2325581,Exclusive Rights,2026-08-25,THERMO FISHER SCIENTIFIC INC.,81853,Toronto Water,,None
-2928,CW2277993,Exclusive Rights,2022-09-23,LEICA GEOSYSTEMS LTD,46000.00,Engineering & Construction Services,,None
-2929,CW2326814,Work of Art,2026-10-29,JORDAN SOOK STUDIOS INC.,174000.00,Economic Development & Culture,,None
-2930,CW2311915,Compatible,2025-12-01, GERSTEIN CRISIS CENTRE,2342439,"Social Development, Finance & Administration,Social Development, Finance & Admin",,None
-2931,CW2311915,Compatible,2025-12-01,GERSTEIN CRISIS CENTRE,2342439,"Social Development, Finance & Administration,Social Development, Finance & Admin",,None
-2932,CW2324001,Work already completed,2025-12-12,East-West Disposal Services Co. Ltd,49712,"Shelter, Support & Housing Administration",,None
-2933,CW2327970,Time Constraint,2026-01-01,"SYMPHONY TALENT, LLC",92047.52,People & Equity,,None
-2934,CW2326404,Work already completed,2026-10-07,CHANTLERS ENVIRONMENTAL SERVICES L,3530.00,City Managers Office,,None
-2935,CW2320074,Exclusive Rights,2026-01-04,INTIME SOLUTIONS INC,32994.00,Corporate Real Estate Management,,None
-2936,CW2305076,Exclusive Rights,2026-10-15,"SHODAN, LLC",57562.56,Toronto Cyber Security,,None
-2937,CW2316000,Confidential/Security,2026-02-18,Confidential,211100.00,Confidential,,None
-2938,CW2316422,Compatible,2026-01-01,VERINT AMERICAS INC.,166792.88,Customer Experience,,None
-2939,CW2314526,Time Constraint,2026-07-01,Ernst & Young,422000.00,Engineering & Construction Services,,None
-2940,CW2315654,Absence of competition,2026-04-22,K9 CENTRAL PET RESORT TRAINING & SPA INC,327000.00,Municipal Licensing & Standards,,None
-2941,CW2314584,Other,2026-01-26,BUILDING ARTS ARCHITECTS INC.,179774.07,Corporate Real Estate Management,,None
-2942,CW2311134 ,Bridging Contract,2025-09-01,RIDEAU RECOGNITION SOLUTIONS INC,240000,People & Equity,,None
-2943,CW2313647,Exclusive Rights,2026-01-01,"CAMPANA SYSTEMS, A DIVISION OF PERSEUS SOFTWARE GROUP CORP.",79398.96,Seniors Services & Long Term Care,,None
-2944,CW2317231,Cost Sharing,2026-01-04,610 BAY LP,50976589.00,Toronto Paramedic Services,,None
-2945,CW2313345,Compatible,2026-01-01,VERINT AMERICAS INC.,46067.00,Toronto Shelter and Support Services,,None
-2946,CW2314855,Other,2026-03-20,HARIRI PONTARINI ARCHITECTS,266680,Corporate Real Estate Management,,None
-2947,CW2310230,Compatible,2025-10-09,J&B ENGINEERING INC,119740,Corporate Real Estate Management,,None
-2948,CW2313437,Exclusive Rights,2026-01-01,OpenText,163958.00,Toronto Water,,None
-2949,CW2324003,Time Constraint,2026-07-31,ST JOSEPH PRINTING LTD,159823,City Clerk's Office,,None
-2950,CW2327287,Exclusive Rights,2026-11-01,WATERS LIMITED,154797,Toronto Water,,None
-2951,CW2311531,Work already completed,2026-06-29,ARCADIS PROFESSIONAL SERVICES (CANADA) INC,148500,Toronto Water,,None
-2952,WS4251974359,Exclusive Rights,2023-12-14,VISIONTEC (2008) LIMITED,239748,Fire Services,,None
-2953,SR4591342651 - WS4620011211,Bridging Contract,2024-07-02,JC ROCK LTD,"$669,900","Parks, Forestry & Recreation,Solid Waste Management Services,Toronto Water,Transportation Services",,None
-2954,WS3933257196,Bridging Contract,2023-07-04,CCR SOLUTIONS,"250,000.00",Corporate Real Estate Management,,None
-2955,CW2311066,Time Constraint,2025-10-14,"	 BLAKE,CASSELS & GRAYDON LLP",165000,"City Manager's Office,Legal Services",,None
-2956,CW2313485,Exclusive Rights,2026-12-18,CTSPEC TECHNOLOGIES INC,281839.80,Toronto Water,,None
-2957,WS3639293670,Exclusive Rights,2025-01-21,Toromont Power Systems Division,"$300,000.00",Toronto Water,,None
-2958,WS4953152816,Compatible,2025-02-03,SAP CANADA INC,666180.00,Technology Services,,None
-2959,WS4842450296,Time Constraint,2024-12-09,"DOCUSIGN, INC.",499330.00,Technology Services,,None
-2960,WS4583547498,Time Constraint,2024-08-02,STRESSCRETE LIMITED,"422,474.00","Parks, Forestry & Recreation",,None
-2961,CW2311672,Bridging Contract,2025-12-01,PETRO CANADA LUBRICANTS INC,55000,Fire Services,,None
-2962,CW2311672,Bridging Contract,2025-12-01,Petro Canada Lubricants Inc.,200000,Fire Services,,None
-2963,CW2329948,Other,2026-02-01,PROMARK TELECON INC,1782715.25,Toronto Water,,None
-2964,CW2227933,Other,2020-02-19,TRCA - TORONTO & REGION CONSERVATIO AUTHORITY,30186884.01,Toronto Water,,None
-2965,CW2326352,Competitive solicitation unsuccessful,2026-10-22,PETRO CANADA LUBRICANTS INC,192088.00,Fleet Services,,None
-2966,CW2325508,Work already completed,2026-09-25,LOWELL SECURITY INC O/A SWORD SECURITY,22911.92,Economic Development & Culture,,None
-2967,CW2320418,Work of Art,2026-01-08,JACQUIE COMRIE PRODUCTIONS INC.,375000,Economic Development & Culture,,None
-2968,CW2308220,Emergency,2025-04-15,ARCHAEOLOGICAL SERVICES INC,105640.00,Toronto Water,,None
-2969,CW2277945,Exclusive Rights,2022-11-10,TYR TACTICAL CANADA ULC,197015.63,Toronto Paramedic Services,,None
-2970,CW2329563,Work already completed,2026-11-02,"BARGAINS GROUP LTD, THE",5806.50,Toronto Shelter and Support Services,,None
-2971,CW2313446,Exclusive Rights,2025-12-22,RAD/COMM SYSTEMS CORP,6559,Solid Waste Management Services,,None
-2972,CW2314015,Bridging Contract,2026-04-01,VHA HOME HEALTHCARE (VISITING HOMEMAKERS ASSOC),82629.00,Seniors Services & Long Term Care,,None
-2973,CW2315894,Bridging Contract,2026-03-01,DAYCO DISTRIBUTING LTD,300000.00,Toronto Shelter and Support Services,,None
-2974,CW2314681,Exclusive Rights,2025-10-11,ESRI CANADA LTD,12895.00,"Social Development, Finance & Admin",,None
-2975,CW2308480,Compatible,2024-10-10,"VIEUX & ASSOCIATES, INC.",89179.00,Technology Services,,None
-2976,WS4243893604,Work Already Completed,2023-12-18,Jame Financial Corporation,81216,Transportation Services,,None
-2977,WS4965322398,Confidential/Security,2025-02-18,Confidential,500000.00,Confidential,,None
-2978,WS4716583997,Time Constraint,2024-08-19,WILLIAMS HR LAW LLP,20340.00,"Parks, Forestry & Recreation",,None
-2979,CW2307580,Time Constraint,2025-05-21,ARCADIS PROFESSIONAL SERVICES (CANADA) INC,"261,600.00",City Planning,,None
-2980,CW2308375,Work of Art,2024-11-19,QUIIN HOPKINS LIAM,255000.00,Economic Development & Culture,,None
-2981,CW2315740,Work already completed,2026-01-16,VERTIGIS NORTH AMERICA LTD.,14553.00,"Social Development, Finance & Admin",,None
-2982,CW2317000,Work already completed,2025-12-10,SURFACE IMPRESSION (CANADA) LIMITED,31225.25,Economic Development & Culture,,None
-2983,CW2321670,Exclusive Rights,2025-10-22,SAP CANADA INC,2097.11,Technology Services,,None
-2984,CW2314757,Work already completed,2025-12-01,UPLAND SOFTWARE INC,490928.00,Technology Services,,None
-2985,CW2307703,Health & Safety Issue,2022-08-09,RATHLIN 2.0 LIMITED,32932.50,Economic Development & Culture,,None
-2986,CW2326921,Compatible,2026-10-01,SEARCHBLOX SOFTWARE INC,88960.00,Technology Services,,None
-2987,CW2328541,Absence of competition,2026-11-05,WORLD COUNCIL ON CITY DATA (WCCD),146000.00,Chief Financial Officers Office,,None
-2988,CW2308457,Other,2025-02-19,NIIBIN INC,94170.00,Purchasing & Materials Management,,None
-2989,CW2312720,Exclusive Rights,2025-12-19,ORACLE CANADA ULC,14524.00,Technology Services,,None
-2990,CW2313165,Competitive solicitation unsuccessful,2025-12-31,IBM CANADA LIMITED,21222117.47,Technology Services,,None
-2991,CW2315469 - 7200000213,Work of Art,2026-07-27,CHRIS CORYN KEMPSTER,160000,Economic Development & Culture,,None
-2992,SR5465565873/CW2312872,Bridging Contract,2026-01-01,AGILITY PR SOLUTIONS CANADA LTD,41887,Strategic Communications,,None
-2993,WS4985573138,Work already completed,2025-06-03,SPARKLEEN SERVICES INC,3200,Corporate Real Estate Management,,None
-2994,CW2314594,Compatible,2026-01-26,BORTOLOTTO DESIGN ARCHITECT INC,85000.00,Childrens Services,,None
-2995,WS4868013379,Compatible,2024-12-16,AQUAFOR BEECH LIMITED,"$487,463.50",Toronto Water,,None
-2996,WS4972348100,Compatible,2025-02-04,14156048 CANADA INC.,6632080.00,Fleet Services,,None
-2997,WS4976208231,Compatible,2025-02-20,SAP CANADA INC,205441.20,Technology Services,,None
-2998,CW2289541,Time Constraint,2023-11-10,READ JONES CHRISTOFFERSEN LTD,1592993.75,Corporate Real Estate Management,,None
-2999,CW2312808,Other,2025-12-02,RITESTART LIMITED,2516085.67,Corporate Real Estate Management,,None
-3000,CW2312769,Exclusive Rights,2025-12-05,ORACLE CANADA ULC,3319602.02,Technology Services,,None
-3001,CW2312593,Compatible,2025-11-24,JOE PACE AND SONS CONTRACTING INC.,0,Corporate Real Estate Management,,None
-3002,CW2312927,Other,2025-12-05,CHRISTIE LITES SALES,6530.20,Corporate Real Estate Management,,None
-3003,CW2312569,Bridging Contract,2025-11-30,PE PREMIER EQUIPMENT ULC,34902.23,Fleet Services,,None
-3004,CW2311431,Bridging Contract,2025-01-12,Petro Canada Lubricants Inc.,200440.00,Fleet Services,,None
-3005,CW2321482,Compatible,2026-04-01,INNOVATEPRO MANAGEMENT CANADA COMPANY,408956.21,Toronto Water,,None
-3006,CW2318791,Bridging Contract,2026-05-01,VALGUARD SECURITY INC.,3483.00,Municipal Licensing & Standards,,None
-3007,CW2318580,Absence of competition,2026-06-18,BURKE & ORION LIMITED,217500.00,"Pension, Payroll & Employee Benefits",,None
-3008,CW2323926,Compatible,2026-08-20,THERE MANAGEMENT CONSULTING INC,90413.00,Ombudsman Toronto,,None
-3009,CW2313719,Time Constraint,2026-02-16,SIEGES DUCHARME INTERNATIONAL (1991,1104461.52,Corporate Real Estate Management,,None
-3010,CW2316970,Other,2026-03-27,FIRE CUBE INC.,190175.00,Corporate Real Estate Management,,None
-3011,CW2312891,Exclusive Rights,2026-01-01,QUATRO GROUP SOFTWARE SYSTEMS INC,1002207.30,People & Equity,,None
-3012,CW2313224,Exclusive Rights,2026-01-01,SPATIAL NETWORKS INC,91264.00,Parks and Recreation,,None
-3013,CW2321157,Emergency,2026-07-01,IPE CANADA INC.,389952,Seniors Services and Long-Term Care,,None
-3014,CW2314923,Exclusive Rights,2026-01-01,VISIONMAX SOLUTIONS INC,75000.00,Parks and Recreation,,None
-3015,CW2322751,Work already completed,2026-07-24,AFIMAC CANADA INC,9277.80,Corporate Real Estate Management,,None
-3016,CW2322787,Compatible,2025-11-19,RESOLVE SOFTWARE GROUP PTY LTD 312B (HEAD OFFICE),12349.66,Toronto Lobbyist Registrar,,None
-3017,CW2310136,Other,2026-01-14,WILLIAMS TOWING SERVICE LTD,129000.00,Toronto Water,,None
-3018,CW2318771,Bridging Contract,2026-05-01,HANK DEENEN LANDSCAPING LTD,166005.07,Childrens Services,,None
-3019,CW2325230,Other,2026-08-01,TM3 INC,4552388.00,Transportation Services,,None
-3020,CW2313186,Exclusive Rights,2026-01-01,QUATRO GROUP SOFTWARE SYSTEMS INC,490405.33,"Pension, Payroll & Employee Benefits",,None
-3021,CW2313228,Exclusive Rights,2026-01-01,QUATRO GROUP SOFTWARE SYSTEMS INC,62774.61,Seniors Services & Long Term Care,,None
-3022,CW2313774,Exclusive Rights,2026-01-01,MICRO FOCUS SOFTWARE (CANADA) ULC,1597134.65,Technology Services,,None
-3023,CW2315207,Exclusive Rights,2026-01-02,EQUORUM CORPORATION,19174.00,Engineering & Construction Services,,None
-3024,CW2321764,Other,2026-06-10,AAI CORP.,348876.00,City Managers Office,,None
-3025,CW2313752,Exclusive Rights,2025-12-20,SAFE SOFTWARE INC,21486.25,Technology Services,,None
-3026,CW2325554,Exclusive Rights,2026-04-01,SAP CANADA INC,3333.00,Technology Services,,None
-3027,CW2316418,Exclusive Rights,2026-06-11,WAJAX LIMITED,212381.00,Fire Services,,None
-3028,WS4574686422,Work already completed,2024-08-09,LEBANESE GARDENS,5841.00,Environment & Climate,,None
-3029,CW2315702,Emergency,2026-01-30,WEBBER INFRASTRUCTURE MANAGEMENT CA,942425.00,Transportation Services,,None
-3030,CW2315788,Exclusive Rights,2026-02-27,MEDALLIA INC,20820.00,Technology Services,,None
-3031,CW2315630,Exclusive Rights,2026-01-01,VERTIGIS NORTH AMERICA LTD.,31100.00,Technology Services,,None
-3032,CW2319436,Bridging Contract,2026-05-01,VALGUARD SECURITY INC.,32736.00,Revenue Services,,None
-3033,CW2318761,Bridging Contract,2026-05-01,VALGUARD SECURITY INC.,28494.00,Solid Waste Management Services,,None
-3034,CW2316987,Work already completed,2025-10-25,BARRICADE TRAFFIC SERVICES INC,39803.40,Transportation Services,,None
-3035,CW2313230,Exclusive Rights,2026-01-01,ITG SYSTEMS INTEGRATION INC,180000.00,Toronto Paramedic Services,,None
-3036,CW2316220,Other,2025-12-17,GRASCAN CONSTRUCTION LTD,4838911.80,Engineering & Construction Services,,None
-3037,CW2320392,Compatible,2026-05-11,N BARRY LYON CONSULTANTS LTD,60000,Housing Secretariat,,None
-3038,CW2328894,Other,2026-10-23,ELLISDON COMMUNITY BUILDERS INC,282000,Housing Secretariat,,None
-3039,CW2246126,Exclusive Rights,2020-12-07,PROMARK TELECON INC,519168.15,Transportation Services,,None
-3040,CW2327569,Compatible,2026-11-25,INTROBA CANADA ENGINEERING LP,93500,Municipal Licensing & Standards,,None
-3041,CW2324629,Bridging Contract,2026-10-29,LEVITT-SAFETY LIMITED,16000.00,Public Health,,None
-3042,WS4290855089,Time Constraint,2023-12-07,CIPPARRONE CONSTRUCTION LTD,500000,Toronto Water,,None
-3043,WS3762762032,Compatible,2023-04-19,UNIVERSAL PROTECTION SERVICE LLC DBA ALLIED UNIVERSAL,"250,000.00",Corporate Real Estate Management,,None
-3044,CW2309687,Other,2025-09-02,AVSHOP.CA,54322,Corporate Real Estate Management,,None
-3045,CW2309687,Other,2025-09-02,SHOPSTIX INC,54322,Corporate Real Estate Management,,None
-3046,WS4319044112,Time Constraint,2024-02-02,ACCENTURE INC.,275000.00,Technology Services,,None
-3047,WS4253989644,Time Constraint,2023-12-07,SUPCO CONSTRUCTION LTD,500000,Toronto Water,,None
-3048,WS4424918129,Work already completed,2024-02-22,ACCESS PLANNING LTD.,"98,000.00",Revenue Services,,None
-3049,WS4793023727-SR4746334399,Work of Art,2024-12-18,Shelley Zhang,"$385,000.00",Economic Development & Culture,,None
-3050,CW2308105,Exclusive Rights,2025-01-01,BLUE CANVAS LABS INC,60500.00,Technology Services,,None
-3051,CW2309581,Other,2025-08-20,CAPITAL PROCUREMENT INC,48380,Corporate Real Estate Management,,None
-3052,CW2309581,Other,2025-08-20,Capital Procurement Inc.,48380,Corporate Real Estate Management,,None
-3053,CW2315309,Emergency,2026-04-24,HATCH LTD,250000,Toronto Water,,None
-3054,CW2327792,Exclusive Rights,2026-08-01,ROCKET SOFTWARE BV,164532.31,Technology Services,,None
-3055,CW2313412,Exclusive Rights,2025-12-18,DARKHORSE EMERGENCY CORP.,165906.00,Fire Services,,None
-3056,CW2313569,Exclusive Rights,2025-12-24,CALLON DIETZ INCORPORATED ONTARIO,3906.60,Engineering & Construction Services,,None
-3057,CW2313623,Exclusive Rights,2025-12-24,SAFE SOFTWARE INC.,39666.66,Toronto Water,,None
-3058,WS4367280077,Exclusive Rights,2023-12-22,Clariti Cloud Inc.,67475.85,Municipal Licensing & Standards,,None
-3059,WS4285116606,Exclusive Rights,2023-12-15,WorkDynamics Technologies Inc.,14496,City Clerks Office,,None
-3060,WS4744389091,Bridging Contract,2024-12-06,ONTARIO DUCT CLEANING,42150.77,Corporate Real Estate Management,,None
-3061,CW2310338,Exclusive Rights,2025-06-15,SAP CANADA INC,4522000.00,Technology Services,,None
-3062,CW2324715,Work already completed,2026-07-28,ELLISDON COMMUNITY BUILDERS INC,141000.00,Housing Secretariat,,None
-3063,CW2326621,Confidential/Security,2026-05-12,Confidential,150000.00,Confidential,,None
-3064,CW2324686,Compatible,2026-10-13,EVOQ Architecture Inc �,133368.00,Corporate Real Estate Management,,None
-3065,CW2308811,Competitive solicitation unsuccessful,2025-07-25,BURGESS ENGINEERING INC,473000,Transportation Services,,None
-3066,CW2316911,Other,2026-04-30,ACLARA TECHNOLOGIES LLC,19956455,Toronto Water,,None
-3067,CW2320676,Work already completed,2025-12-01,COSTAR INTERNATIONAL LLC,28474,Economic Development & Culture,,None
-3068,CW2322829,Work already completed,2026-05-21,MINOKAW OFF RESERVE BUSINESS CONSULTING INCORPORATED,75000,Ombudsman Toronto,,None
-3069,CW2288030,Bridging Contract,2023-10-17,WORK AUTHORITY,1500.00,Toronto Emergency Management,,None
-3070,CW2307117,Confidential/Security,2025-02-26,Confidential,500000.00,Confidential,,None
-3071,CW2307187,Confidential/Security,2025-02-21,Confidential,500000.00,Confidential,,None
-3072,CW2307149,Confidential/Security,2025-02-03,Confidential,500000.00,Confidential,,None
-3073,SR4058480051,Time Constraint,2023-08-22,R Courier,500000,Public Health,,None
-3074,WS4115444143,Time Constraint,2023-09-04,GHD LIMITED,180000,Toronto Water,,None
-3075,CW2329208,Time Constraint,2026-11-04,MAUREEN CARTER WHITNEY,199999.00,Office of the Integrity Commissioner,,None
-3076,CW2316367,Exclusive Rights,2026-02-20,ACLARA TECHNOLOGIES LLC,287243.79,Toronto Water,,None
-3077,CW2321526,Work already completed,2026-05-29,RESCUE 7 INC,10647.00,Parks and Recreation,,None
-3078,CW2313599,Competitive solicitation unsuccessful,2025-12-31,IBM CANADA LIMITED,21222117.00,Technology Services,,None
-3079,CW2323936,Exclusive Rights,2026-07-01,TRIMBLE CANADA CORPORATION,1180374.50,Toronto Water,,None
-3080,CW2307606,Time Constraint,2026-02-26,OPEN REGENERATIVE TECHNOLOGIES INC,458375.00,"Environment, Climate & Forestry",,None
-3081,CW2324237,Exclusive Rights,2026-05-02,SAP CANADA INC,1714439.40,Technology Services,,None
-3082,CW2313222,Exclusive Rights,2026-07-01,LUCIDEA TECHNOLOGIES CORP,17654.00,City Clerks,,None
-3083,CW2313683,Bridging Contract,2026-02-26,UNIT 11 INC,162783,Economic Development & Culture,,None
-3084,CW2313375,Work already completed,2026-01-03,ARTIK,8802,"Social Development, Finance & Administration,Social Development, Finance & Admin",,None
-3085,CW2320722,Time Constraint,2026-04-23,CDW CANADA INC,40917.72,Toronto Paramedic Services,,None
-3086,CW2320698,Exclusive Rights,2026-05-13,BLOOMFIRE INC,56258.46,Technology Services,,None
-3087,CW2321716,Exclusive Rights,2026-04-13,SAP CANADA INC,20208.06,Technology Services,,None
-3088,WS4367074491,Time Constraint,2024-03-04,EN VILLE EVENT DESIGN & CATERING INC.,4048.53,Economic Development & Culture,,None
-3089,CW2309131,Bridging Contract,2025-07-15,ACKLANDS-GRAINGER INC,"3,053,675 ","Corporate Real Estate Management,Fire Services,Fleet Services,Office of Emergency Management,Parks, Forestry & Recreation,Purchasing & Materials Management,Solid Waste Management Services,Toronto Paramedic Services,Toronto Water",,None
-3090,SR3994185051,Compatible,2023-09-01,Unity Health Toronto,81200,Long-Term Care Homes & Services,,None
-3091,CW2312697,Exclusive Rights,2025-12-01,TRECAN COMBUSTION LIMITED,2820145.00,Fleet Services,,None
-3092,CW2321925,Exclusive Rights,2026-03-12,SAP CANADA INC,4041.61,Technology Services,,None
-3093,CW2321508,Work of Art,2026-05-29,JORDAN SOOK STUDIOS INC.,514250.00,Economic Development & Culture,,None
-3094,CW2308961,Work already completed,2025-06-09,INFINIGUARD SECURITY AND PROTECTION SERVICES INC.,5112.00,Corporate Real Estate Management,,None
-3095,WS4227371038,Health & Safety Issue,2024-02-27,YUMMY CATERING SERVICES INC,150000.00,Toronto Shelter and Support Services,,None
-3096,WS4223365692,Bridging Contract,2024-01-12,APPLEWOOD ROOFING & SHEET METAL LTD,"371,612.75",Corporate Real Estate Management,,None
+2915,CW2327004,Exclusive Rights,2026-09-10,TRANSNOMIS SOLUTIONS INC.,320000.00,Transportation Services,,None
+2916,CW2310036,Compatible,2025-11-29,SIGHT N SOUND DESIGN INC,35975.00,Toronto Court Services,,None
+2917,CW2324835,Other,2026-08-01,BLACK & MCDONALD LIMITED,16027600.00,Transportation Services,,None
+2918,CW2317010,Exclusive Rights,2026-04-01,READ JONES CHRISTOFFERSEN LTD,3272178.00,Corporate Real Estate Management,,None
+2919,CW2322194,Exclusive Rights,2026-06-01,MICROSOFT CANADA INC,11539594.80,Technology Services,,None
+2920,CW2311812,Absence of competition,2025-09-29,Crean Consulting,25000,Ombudsman Toronto,,None
+2921,CW2308649,Exclusive Rights,2025-02-05,ALL TURF LTD,11995.00,Parks and Recreation,,None
+2922,CW2307572,Exclusive Rights,2025-04-16,SIEMENS HEALTHINEERS,484906.00,Toronto Paramedic Services,,None
+2923,CW2314392,Bridging Contract,2026-01-03,CITY DISPENSERS INC,500000.00,Employment & Social Services,,None
+2924,CW2325911,Bridging Contract,2026-10-01,R&M GORMAN HAY & STRAW INC,50000.00,Parks and Recreation,,None
+2925,CW2320392,Compatible,2026-11-05,N BARRY LYON CONSULTANTS LTD,60000,Housing Secretariat,,None
+2926,CW2320392,Compatible,2026-11-05,N. Barry Lyon Consultants Limited,60000,Housing Secretariat,,None
+2927,CW2311025,Other,2025-10-10,NEPTUNE TECHNOLOGY GROUP (CANADA) LTD,54920500,Toronto Water,,None
+2928,CW2325581,Exclusive Rights,2026-08-25,THERMO FISHER SCIENTIFIC INC.,81853,Toronto Water,,None
+2929,CW2277993,Exclusive Rights,2022-09-23,LEICA GEOSYSTEMS LTD,46000.00,Engineering & Construction Services,,None
+2930,CW2326814,Work of Art,2026-10-29,JORDAN SOOK STUDIOS INC.,174000.00,Economic Development & Culture,,None
+2931,CW2311915,Compatible,2025-12-01, GERSTEIN CRISIS CENTRE,2342439,"Social Development, Finance & Administration,Social Development, Finance & Admin",,None
+2932,CW2311915,Compatible,2025-12-01,GERSTEIN CRISIS CENTRE,2342439,"Social Development, Finance & Administration,Social Development, Finance & Admin",,None
+2933,CW2324001,Work already completed,2025-12-12,East-West Disposal Services Co. Ltd,49712,"Shelter, Support & Housing Administration",,None
+2934,CW2327970,Time Constraint,2026-01-01,"SYMPHONY TALENT, LLC",92047.52,People & Equity,,None
+2935,CW2326404,Work already completed,2026-10-07,CHANTLERS ENVIRONMENTAL SERVICES L,3530.00,City Managers Office,,None
+2936,CW2320074,Exclusive Rights,2026-01-04,INTIME SOLUTIONS INC,32994.00,Corporate Real Estate Management,,None
+2937,CW2305076,Exclusive Rights,2026-10-15,"SHODAN, LLC",57562.56,Toronto Cyber Security,,None
+2938,CW2316000,Confidential/Security,2026-02-18,Confidential,211100.00,Confidential,,None
+2939,CW2316422,Compatible,2026-01-01,VERINT AMERICAS INC.,166792.88,Customer Experience,,None
+2940,CW2314526,Time Constraint,2026-07-01,Ernst & Young,422000.00,Engineering & Construction Services,,None
+2941,CW2315654,Absence of competition,2026-04-22,K9 CENTRAL PET RESORT TRAINING & SPA INC,327000.00,Municipal Licensing & Standards,,None
+2942,CW2314584,Other,2026-01-26,BUILDING ARTS ARCHITECTS INC.,179774.07,Corporate Real Estate Management,,None
+2943,CW2311134 ,Bridging Contract,2025-09-01,RIDEAU RECOGNITION SOLUTIONS INC,240000,People & Equity,,None
+2944,CW2313647,Exclusive Rights,2026-01-01,"CAMPANA SYSTEMS, A DIVISION OF PERSEUS SOFTWARE GROUP CORP.",79398.96,Seniors Services & Long Term Care,,None
+2945,CW2317231,Cost Sharing,2026-01-04,610 BAY LP,50976589.00,Toronto Paramedic Services,,None
+2946,CW2313345,Compatible,2026-01-01,VERINT AMERICAS INC.,46067.00,Toronto Shelter and Support Services,,None
+2947,CW2314855,Other,2026-03-20,HARIRI PONTARINI ARCHITECTS,266680,Corporate Real Estate Management,,None
+2948,CW2310230,Compatible,2025-10-09,J&B ENGINEERING INC,119740,Corporate Real Estate Management,,None
+2949,CW2313437,Exclusive Rights,2026-01-01,OpenText,163958.00,Toronto Water,,None
+2950,CW2324003,Time Constraint,2026-07-31,ST JOSEPH PRINTING LTD,159823,City Clerk's Office,,None
+2951,CW2327287,Exclusive Rights,2026-11-01,WATERS LIMITED,154797,Toronto Water,,None
+2952,CW2311531,Work already completed,2026-06-29,ARCADIS PROFESSIONAL SERVICES (CANADA) INC,148500,Toronto Water,,None
+2953,WS4251974359,Exclusive Rights,2023-12-14,VISIONTEC (2008) LIMITED,239748,Fire Services,,None
+2954,SR4591342651 - WS4620011211,Bridging Contract,2024-07-02,JC ROCK LTD,"$669,900","Parks, Forestry & Recreation,Solid Waste Management Services,Toronto Water,Transportation Services",,None
+2955,WS3933257196,Bridging Contract,2023-07-04,CCR SOLUTIONS,"250,000.00",Corporate Real Estate Management,,None
+2956,CW2311066,Time Constraint,2025-10-14,"	 BLAKE,CASSELS & GRAYDON LLP",165000,"City Manager's Office,Legal Services",,None
+2957,CW2313485,Exclusive Rights,2026-12-18,CTSPEC TECHNOLOGIES INC,281839.80,Toronto Water,,None
+2958,WS3639293670,Exclusive Rights,2025-01-21,Toromont Power Systems Division,"$300,000.00",Toronto Water,,None
+2959,WS4953152816,Compatible,2025-02-03,SAP CANADA INC,666180.00,Technology Services,,None
+2960,WS4842450296,Time Constraint,2024-12-09,"DOCUSIGN, INC.",499330.00,Technology Services,,None
+2961,WS4583547498,Time Constraint,2024-08-02,STRESSCRETE LIMITED,"422,474.00","Parks, Forestry & Recreation",,None
+2962,CW2311672,Bridging Contract,2025-12-01,PETRO CANADA LUBRICANTS INC,55000,Fire Services,,None
+2963,CW2311672,Bridging Contract,2025-12-01,Petro Canada Lubricants Inc.,200000,Fire Services,,None
+2964,CW2329948,Other,2026-02-01,PROMARK TELECON INC,1782715.25,Toronto Water,,None
+2965,CW2227933,Other,2020-02-19,TRCA - TORONTO & REGION CONSERVATIO AUTHORITY,30186884.01,Toronto Water,,None
+2966,CW2326352,Competitive solicitation unsuccessful,2026-10-22,PETRO CANADA LUBRICANTS INC,192088.00,Fleet Services,,None
+2967,CW2325508,Work already completed,2026-09-25,LOWELL SECURITY INC O/A SWORD SECURITY,22911.92,Economic Development & Culture,,None
+2968,CW2320418,Work of Art,2026-01-08,JACQUIE COMRIE PRODUCTIONS INC.,375000,Economic Development & Culture,,None
+2969,CW2308220,Emergency,2025-04-15,ARCHAEOLOGICAL SERVICES INC,105640.00,Toronto Water,,None
+2970,CW2277945,Exclusive Rights,2022-11-10,TYR TACTICAL CANADA ULC,197015.63,Toronto Paramedic Services,,None
+2971,CW2329563,Work already completed,2026-11-02,"BARGAINS GROUP LTD, THE",5806.50,Toronto Shelter and Support Services,,None
+2972,CW2313446,Exclusive Rights,2025-12-22,RAD/COMM SYSTEMS CORP,6559,Solid Waste Management Services,,None
+2973,CW2314015,Bridging Contract,2026-04-01,VHA HOME HEALTHCARE (VISITING HOMEMAKERS ASSOC),82629.00,Seniors Services & Long Term Care,,None
+2974,CW2315894,Bridging Contract,2026-03-01,DAYCO DISTRIBUTING LTD,300000.00,Toronto Shelter and Support Services,,None
+2975,CW2314681,Exclusive Rights,2025-10-11,ESRI CANADA LTD,12895.00,"Social Development, Finance & Admin",,None
+2976,CW2308480,Compatible,2024-10-10,"VIEUX & ASSOCIATES, INC.",89179.00,Technology Services,,None
+2977,WS4243893604,Work Already Completed,2023-12-18,Jame Financial Corporation,81216,Transportation Services,,None
+2978,WS4965322398,Confidential/Security,2025-02-18,Confidential,500000.00,Confidential,,None
+2979,WS4716583997,Time Constraint,2024-08-19,WILLIAMS HR LAW LLP,20340.00,"Parks, Forestry & Recreation",,None
+2980,CW2307580,Time Constraint,2025-05-21,ARCADIS PROFESSIONAL SERVICES (CANADA) INC,"261,600.00",City Planning,,None
+2981,CW2308375,Work of Art,2024-11-19,QUIIN HOPKINS LIAM,255000.00,Economic Development & Culture,,None
+2982,CW2315740,Work already completed,2026-01-16,VERTIGIS NORTH AMERICA LTD.,14553.00,"Social Development, Finance & Admin",,None
+2983,CW2317000,Work already completed,2025-12-10,SURFACE IMPRESSION (CANADA) LIMITED,31225.25,Economic Development & Culture,,None
+2984,CW2321670,Exclusive Rights,2025-10-22,SAP CANADA INC,2097.11,Technology Services,,None
+2985,CW2314757,Work already completed,2025-12-01,UPLAND SOFTWARE INC,490928.00,Technology Services,,None
+2986,CW2307703,Health & Safety Issue,2022-08-09,RATHLIN 2.0 LIMITED,32932.50,Economic Development & Culture,,None
+2987,CW2326921,Compatible,2026-10-01,SEARCHBLOX SOFTWARE INC,88960.00,Technology Services,,None
+2988,CW2328541,Absence of competition,2026-11-05,WORLD COUNCIL ON CITY DATA (WCCD),146000.00,Chief Financial Officers Office,,None
+2989,CW2308457,Other,2025-02-19,NIIBIN INC,94170.00,Purchasing & Materials Management,,None
+2990,CW2312720,Exclusive Rights,2025-12-19,ORACLE CANADA ULC,14524.00,Technology Services,,None
+2991,CW2313165,Competitive solicitation unsuccessful,2025-12-31,IBM CANADA LIMITED,21222117.47,Technology Services,,None
+2992,CW2315469 - 7200000213,Work of Art,2026-07-27,CHRIS CORYN KEMPSTER,160000,Economic Development & Culture,,None
+2993,SR5465565873/CW2312872,Bridging Contract,2026-01-01,AGILITY PR SOLUTIONS CANADA LTD,41887,Strategic Communications,,None
+2994,WS4985573138,Work already completed,2025-06-03,SPARKLEEN SERVICES INC,3200,Corporate Real Estate Management,,None
+2995,CW2314594,Compatible,2026-01-26,BORTOLOTTO DESIGN ARCHITECT INC,85000.00,Childrens Services,,None
+2996,WS4868013379,Compatible,2024-12-16,AQUAFOR BEECH LIMITED,"$487,463.50",Toronto Water,,None
+2997,WS4972348100,Compatible,2025-02-04,14156048 CANADA INC.,6632080.00,Fleet Services,,None
+2998,WS4976208231,Compatible,2025-02-20,SAP CANADA INC,205441.20,Technology Services,,None
+2999,CW2289541,Time Constraint,2023-11-10,READ JONES CHRISTOFFERSEN LTD,1592993.75,Corporate Real Estate Management,,None
+3000,CW2312808,Other,2025-12-02,RITESTART LIMITED,2516085.67,Corporate Real Estate Management,,None
+3001,CW2312769,Exclusive Rights,2025-12-05,ORACLE CANADA ULC,3319602.02,Technology Services,,None
+3002,CW2312593,Compatible,2025-11-24,JOE PACE AND SONS CONTRACTING INC.,0,Corporate Real Estate Management,,None
+3003,CW2312927,Other,2025-12-05,CHRISTIE LITES SALES,6530.20,Corporate Real Estate Management,,None
+3004,CW2312569,Bridging Contract,2025-11-30,PE PREMIER EQUIPMENT ULC,34902.23,Fleet Services,,None
+3005,CW2311431,Bridging Contract,2025-01-12,Petro Canada Lubricants Inc.,200440.00,Fleet Services,,None
+3006,CW2321482,Compatible,2026-04-01,INNOVATEPRO MANAGEMENT CANADA COMPANY,408956.21,Toronto Water,,None
+3007,CW2318791,Bridging Contract,2026-05-01,VALGUARD SECURITY INC.,3483.00,Municipal Licensing & Standards,,None
+3008,CW2318580,Absence of competition,2026-06-18,BURKE & ORION LIMITED,217500.00,"Pension, Payroll & Employee Benefits",,None
+3009,CW2323926,Compatible,2026-08-20,THERE MANAGEMENT CONSULTING INC,90413.00,Ombudsman Toronto,,None
+3010,CW2313719,Time Constraint,2026-02-16,SIEGES DUCHARME INTERNATIONAL (1991,1104461.52,Corporate Real Estate Management,,None
+3011,CW2316970,Other,2026-03-27,FIRE CUBE INC.,190175.00,Corporate Real Estate Management,,None
+3012,CW2312891,Exclusive Rights,2026-01-01,QUATRO GROUP SOFTWARE SYSTEMS INC,1002207.30,People & Equity,,None
+3013,CW2313224,Exclusive Rights,2026-01-01,SPATIAL NETWORKS INC,91264.00,Parks and Recreation,,None
+3014,CW2321157,Emergency,2026-07-01,IPE CANADA INC.,389952,Seniors Services and Long-Term Care,,None
+3015,CW2314923,Exclusive Rights,2026-01-01,VISIONMAX SOLUTIONS INC,75000.00,Parks and Recreation,,None
+3016,CW2322751,Work already completed,2026-07-24,AFIMAC CANADA INC,9277.80,Corporate Real Estate Management,,None
+3017,CW2322787,Compatible,2025-11-19,RESOLVE SOFTWARE GROUP PTY LTD 312B (HEAD OFFICE),12349.66,Toronto Lobbyist Registrar,,None
+3018,CW2310136,Other,2026-01-14,WILLIAMS TOWING SERVICE LTD,129000.00,Toronto Water,,None
+3019,CW2318771,Bridging Contract,2026-05-01,HANK DEENEN LANDSCAPING LTD,166005.07,Childrens Services,,None
+3020,CW2325230,Other,2026-08-01,TM3 INC,4552388.00,Transportation Services,,None
+3021,CW2313186,Exclusive Rights,2026-01-01,QUATRO GROUP SOFTWARE SYSTEMS INC,490405.33,"Pension, Payroll & Employee Benefits",,None
+3022,CW2313228,Exclusive Rights,2026-01-01,QUATRO GROUP SOFTWARE SYSTEMS INC,62774.61,Seniors Services & Long Term Care,,None
+3023,CW2313774,Exclusive Rights,2026-01-01,MICRO FOCUS SOFTWARE (CANADA) ULC,1597134.65,Technology Services,,None
+3024,CW2315207,Exclusive Rights,2026-01-02,EQUORUM CORPORATION,19174.00,Engineering & Construction Services,,None
+3025,CW2321764,Other,2026-06-10,AAI CORP.,348876.00,City Managers Office,,None
+3026,CW2313752,Exclusive Rights,2025-12-20,SAFE SOFTWARE INC,21486.25,Technology Services,,None
+3027,CW2325554,Exclusive Rights,2026-04-01,SAP CANADA INC,3333.00,Technology Services,,None
+3028,CW2316418,Exclusive Rights,2026-06-11,WAJAX LIMITED,212381.00,Fire Services,,None
+3029,WS4574686422,Work already completed,2024-08-09,LEBANESE GARDENS,5841.00,Environment & Climate,,None
+3030,CW2315702,Emergency,2026-01-30,WEBBER INFRASTRUCTURE MANAGEMENT CA,942425.00,Transportation Services,,None
+3031,CW2315788,Exclusive Rights,2026-02-27,MEDALLIA INC,20820.00,Technology Services,,None
+3032,CW2315630,Exclusive Rights,2026-01-01,VERTIGIS NORTH AMERICA LTD.,31100.00,Technology Services,,None
+3033,CW2319436,Bridging Contract,2026-05-01,VALGUARD SECURITY INC.,32736.00,Revenue Services,,None
+3034,CW2318761,Bridging Contract,2026-05-01,VALGUARD SECURITY INC.,28494.00,Solid Waste Management Services,,None
+3035,CW2316987,Work already completed,2025-10-25,BARRICADE TRAFFIC SERVICES INC,39803.40,Transportation Services,,None
+3036,CW2313230,Exclusive Rights,2026-01-01,ITG SYSTEMS INTEGRATION INC,180000.00,Toronto Paramedic Services,,None
+3037,CW2316220,Other,2025-12-17,GRASCAN CONSTRUCTION LTD,4838911.80,Engineering & Construction Services,,None
+3038,CW2320392,Compatible,2026-05-11,N BARRY LYON CONSULTANTS LTD,60000,Housing Secretariat,,None
+3039,CW2328894,Other,2026-10-23,ELLISDON COMMUNITY BUILDERS INC,282000,Housing Secretariat,,None
+3040,CW2246126,Exclusive Rights,2020-12-07,PROMARK TELECON INC,519168.15,Transportation Services,,None
+3041,CW2327569,Compatible,2026-11-25,INTROBA CANADA ENGINEERING LP,93500,Municipal Licensing & Standards,,None
+3042,CW2324629,Bridging Contract,2026-10-29,LEVITT-SAFETY LIMITED,16000.00,Public Health,,None
+3043,WS4290855089,Time Constraint,2023-12-07,CIPPARRONE CONSTRUCTION LTD,500000,Toronto Water,,None
+3044,WS3762762032,Compatible,2023-04-19,UNIVERSAL PROTECTION SERVICE LLC DBA ALLIED UNIVERSAL,"250,000.00",Corporate Real Estate Management,,None
+3045,CW2309687,Other,2025-09-02,AVSHOP.CA,54322,Corporate Real Estate Management,,None
+3046,CW2309687,Other,2025-09-02,SHOPSTIX INC,54322,Corporate Real Estate Management,,None
+3047,WS4319044112,Time Constraint,2024-02-02,ACCENTURE INC.,275000.00,Technology Services,,None
+3048,WS4253989644,Time Constraint,2023-12-07,SUPCO CONSTRUCTION LTD,500000,Toronto Water,,None
+3049,WS4424918129,Work already completed,2024-02-22,ACCESS PLANNING LTD.,"98,000.00",Revenue Services,,None
+3050,WS4793023727-SR4746334399,Work of Art,2024-12-18,Shelley Zhang,"$385,000.00",Economic Development & Culture,,None
+3051,CW2308105,Exclusive Rights,2025-01-01,BLUE CANVAS LABS INC,60500.00,Technology Services,,None
+3052,CW2309581,Other,2025-08-20,CAPITAL PROCUREMENT INC,48380,Corporate Real Estate Management,,None
+3053,CW2309581,Other,2025-08-20,Capital Procurement Inc.,48380,Corporate Real Estate Management,,None
+3054,CW2315309,Emergency,2026-04-24,HATCH LTD,250000,Toronto Water,,None
+3055,CW2327792,Exclusive Rights,2026-08-01,ROCKET SOFTWARE BV,164532.31,Technology Services,,None
+3056,CW2313412,Exclusive Rights,2025-12-18,DARKHORSE EMERGENCY CORP.,165906.00,Fire Services,,None
+3057,CW2313569,Exclusive Rights,2025-12-24,CALLON DIETZ INCORPORATED ONTARIO,3906.60,Engineering & Construction Services,,None
+3058,CW2313623,Exclusive Rights,2025-12-24,SAFE SOFTWARE INC.,39666.66,Toronto Water,,None
+3059,WS4367280077,Exclusive Rights,2023-12-22,Clariti Cloud Inc.,67475.85,Municipal Licensing & Standards,,None
+3060,WS4285116606,Exclusive Rights,2023-12-15,WorkDynamics Technologies Inc.,14496,City Clerks Office,,None
+3061,WS4744389091,Bridging Contract,2024-12-06,ONTARIO DUCT CLEANING,42150.77,Corporate Real Estate Management,,None
+3062,CW2310338,Exclusive Rights,2025-06-15,SAP CANADA INC,4522000.00,Technology Services,,None
+3063,CW2324715,Work already completed,2026-07-28,ELLISDON COMMUNITY BUILDERS INC,141000.00,Housing Secretariat,,None
+3064,CW2326621,Confidential/Security,2026-05-12,Confidential,150000.00,Confidential,,None
+3065,CW2324686,Compatible,2026-10-13,EVOQ Architecture Inc �,133368.00,Corporate Real Estate Management,,None
+3066,CW2308811,Competitive solicitation unsuccessful,2025-07-25,BURGESS ENGINEERING INC,473000,Transportation Services,,None
+3067,CW2316911,Other,2026-04-30,ACLARA TECHNOLOGIES LLC,19956455,Toronto Water,,None
+3068,CW2320676,Work already completed,2025-12-01,COSTAR INTERNATIONAL LLC,28474,Economic Development & Culture,,None
+3069,CW2322829,Work already completed,2026-05-21,MINOKAW OFF RESERVE BUSINESS CONSULTING INCORPORATED,75000,Ombudsman Toronto,,None
+3070,CW2288030,Bridging Contract,2023-10-17,WORK AUTHORITY,1500.00,Toronto Emergency Management,,None
+3071,CW2307117,Confidential/Security,2025-02-26,Confidential,500000.00,Confidential,,None
+3072,CW2307187,Confidential/Security,2025-02-21,Confidential,500000.00,Confidential,,None
+3073,CW2307149,Confidential/Security,2025-02-03,Confidential,500000.00,Confidential,,None
+3074,SR4058480051,Time Constraint,2023-08-22,R Courier,500000,Public Health,,None
+3075,WS4115444143,Time Constraint,2023-09-04,GHD LIMITED,180000,Toronto Water,,None
+3076,CW2329208,Time Constraint,2026-11-04,MAUREEN CARTER WHITNEY,199999.00,Office of the Integrity Commissioner,,None
+3077,CW2316367,Exclusive Rights,2026-02-20,ACLARA TECHNOLOGIES LLC,287243.79,Toronto Water,,None
+3078,CW2321526,Work already completed,2026-05-29,RESCUE 7 INC,10647.00,Parks and Recreation,,None
+3079,CW2313599,Competitive solicitation unsuccessful,2025-12-31,IBM CANADA LIMITED,21222117.00,Technology Services,,None
+3080,CW2323936,Exclusive Rights,2026-07-01,TRIMBLE CANADA CORPORATION,1180374.50,Toronto Water,,None
+3081,CW2307606,Time Constraint,2026-02-26,OPEN REGENERATIVE TECHNOLOGIES INC,458375.00,"Environment, Climate & Forestry",,None
+3082,CW2324237,Exclusive Rights,2026-05-02,SAP CANADA INC,1714439.40,Technology Services,,None
+3083,CW2313222,Exclusive Rights,2026-07-01,LUCIDEA TECHNOLOGIES CORP,17654.00,City Clerks,,None
+3084,CW2313683,Bridging Contract,2026-02-26,UNIT 11 INC,162783,Economic Development & Culture,,None
+3085,CW2313375,Work already completed,2026-01-03,ARTIK,8802,"Social Development, Finance & Administration,Social Development, Finance & Admin",,None
+3086,CW2320722,Time Constraint,2026-04-23,CDW CANADA INC,40917.72,Toronto Paramedic Services,,None
+3087,CW2320698,Exclusive Rights,2026-05-13,BLOOMFIRE INC,56258.46,Technology Services,,None
+3088,CW2321716,Exclusive Rights,2026-04-13,SAP CANADA INC,20208.06,Technology Services,,None
+3089,WS4367074491,Time Constraint,2024-03-04,EN VILLE EVENT DESIGN & CATERING INC.,4048.53,Economic Development & Culture,,None
+3090,CW2309131,Bridging Contract,2025-07-15,ACKLANDS-GRAINGER INC,"3,053,675 ","Corporate Real Estate Management,Fire Services,Fleet Services,Office of Emergency Management,Parks, Forestry & Recreation,Purchasing & Materials Management,Solid Waste Management Services,Toronto Paramedic Services,Toronto Water",,None
+3091,SR3994185051,Compatible,2023-09-01,Unity Health Toronto,81200,Long-Term Care Homes & Services,,None
+3092,CW2312697,Exclusive Rights,2025-12-01,TRECAN COMBUSTION LIMITED,2820145.00,Fleet Services,,None
+3093,CW2321925,Exclusive Rights,2026-03-12,SAP CANADA INC,4041.61,Technology Services,,None
+3094,CW2321508,Work of Art,2026-05-29,JORDAN SOOK STUDIOS INC.,514250.00,Economic Development & Culture,,None
+3095,CW2308961,Work already completed,2025-06-09,INFINIGUARD SECURITY AND PROTECTION SERVICES INC.,5112.00,Corporate Real Estate Management,,None
+3096,WS4227371038,Health & Safety Issue,2024-02-27,YUMMY CATERING SERVICES INC,150000.00,Toronto Shelter and Support Services,,None
+3097,WS4223365692,Bridging Contract,2024-01-12,APPLEWOOD ROOFING & SHEET METAL LTD,"371,612.75",Corporate Real Estate Management,,None
