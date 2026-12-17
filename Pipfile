@@ -10,4 +10,4 @@ requests = "2.33.0"
 black = "26.10.1"
 
 [requires]
-python_version = "3.14"
+python_version = "3.15"
